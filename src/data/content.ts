@@ -2,6 +2,9 @@
 import ecommerce1 from "@/assets/ecommerce-1.jpg";
 import ecommerce2 from "@/assets/ecommerce-2.jpg";
 import ecommerce3 from "@/assets/ecommerce-3.jpg";
+import e2eProject1 from "@/assets/e2eProject-1.png";
+import e2eProject2 from "@/assets/e2eProject-2.png";
+import e2eProject3 from "@/assets/e2eProject-3.png";
 import twp90_1 from "@/assets/twp90-1.jpg";
 import twp90_2 from "@/assets/twp90-2.jpg";
 import twp90_3 from "@/assets/twp90-3.jpg";
@@ -19,8 +22,9 @@ export const profile = {
   whatsapp: "https://wa.me/6281215841637",
 };
 
-/** Swap these with real screenshots – order defines carousel order. */
+/** Image order defines each project's carousel order. */
 export const projectImages: Record<string, string[]> = {
+  "sales-system": [e2eProject1, e2eProject2, e2eProject3],
   ecommerce: [ecommerce1, ecommerce2, ecommerce3],
   twp90: [twp90_1, twp90_2, twp90_3],
 };
