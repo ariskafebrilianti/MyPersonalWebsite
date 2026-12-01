@@ -101,7 +101,16 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
   return (
     <article className="grid gap-10 lg:grid-cols-2 lg:gap-16">
       <div className={cn(index % 2 === 1 && "lg:order-2")}>
-        <ProjectCarousel images={images} title={project.title} slideLabel={L.slide} />
+        {images.length > 0 ? (
+          <ProjectCarousel images={images} title={project.title} slideLabel={L.slide} />
+        ) : (
+          <div className="flex aspect-[16/10] flex-col items-center justify-center rounded-2xl border border-border bg-gradient-blush px-8 text-center shadow-soft">
+            <p className="eyebrow">{L.previewTitle}</p>
+            <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
+              {L.previewNote}
+            </p>
+          </div>
+        )}
       </div>
 
       <div className="flex flex-col">
@@ -181,6 +190,48 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
                 className="inline-flex items-center gap-2"
               >
                 {L.viewDemo}
+                <ExternalLink className="h-4 w-4" />
+              </a>
+            </Button>
+          )}
+
+          {project.repoUrl && (
+            <Button asChild variant="default">
+              <a
+                href={project.repoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2"
+              >
+                {L.viewRepo}
+                <ExternalLink className="h-4 w-4" />
+              </a>
+            </Button>
+          )}
+
+          {project.videoUrl && (
+            <Button asChild variant="outline">
+              <a
+                href={project.videoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2"
+              >
+                {L.viewVideo}
+                <ExternalLink className="h-4 w-4" />
+              </a>
+            </Button>
+          )}
+
+          {project.docsUrl && (
+            <Button asChild variant="outline">
+              <a
+                href={project.docsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2"
+              >
+                {L.viewDocs}
                 <ExternalLink className="h-4 w-4" />
               </a>
             </Button>

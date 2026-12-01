@@ -30,13 +30,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Portfolio of Ariska Febrilianti, Data Analyst in Jakarta: commercial data audits, SQL, Python, Power BI, and WebGIS for measurable business decisions.",
+          "Portfolio of Ariska Febrilianti, Data Analyst in Jakarta, featuring sales data management, SQL analytics, Power BI reporting, and customer retention projects.",
       },
       { property: "og:title", content: "Ariska Febrilianti — Data Analyst Portfolio" },
       {
         property: "og:description",
         content:
-          "Data Analyst with experience auditing commercial data across 10+ business units — SQL, Python, Power BI, plus a frontend web development skillset.",
+          "Data Analyst portfolio featuring sales ETL, credit-risk reporting, customer retention analysis, SQL, Python, and Power BI.",
       },
       { property: "og:type", content: "profile" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -62,8 +62,7 @@ function Section({
   children: ReactNode;
   tone?: "background" | "cream" | "ivory";
 }) {
-  const bg =
-    tone === "cream" ? "bg-cream" : tone === "ivory" ? "bg-ivory" : "bg-background";
+  const bg = tone === "cream" ? "bg-cream" : tone === "ivory" ? "bg-ivory" : "bg-background";
   return (
     <section id={id} className={`${bg} scroll-section px-6 py-24 md:py-32`}>
       <div className="mx-auto max-w-6xl">
@@ -138,9 +137,7 @@ function Navbar() {
               onClick={(e) => go(e, item.id)}
               className={cn(
                 "text-xs tracking-[0.18em] uppercase transition-colors",
-                active === item.id
-                  ? "text-primary"
-                  : "text-muted-foreground hover:text-primary",
+                active === item.id ? "text-primary" : "text-muted-foreground hover:text-primary",
               )}
             >
               {item.label}
@@ -195,7 +192,10 @@ function Portfolio() {
     event.preventDefault();
     const el = document.getElementById(id);
     if (!el) return;
-    window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 84, behavior: "smooth" });
+    window.scrollTo({
+      top: el.getBoundingClientRect().top + window.scrollY - 84,
+      behavior: "smooth",
+    });
   };
 
   return (
@@ -285,12 +285,7 @@ function Portfolio() {
       </section>
 
       {/* About */}
-      <Section
-        id="about"
-        eyebrow={t.about.eyebrow}
-        title={t.about.heading}
-        tone="ivory"
-      >
+      <Section id="about" eyebrow={t.about.eyebrow} title={t.about.heading} tone="ivory">
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
           <p className="text-base leading-[1.8] text-foreground/85 md:text-lg">{t.about.text}</p>
           <div className="grid gap-6 self-start">
@@ -446,7 +441,12 @@ function Portfolio() {
 
             <div className="space-y-4">
               {[
-                { icon: Mail, label: profile.email, href: `mailto:${profile.email}`, name: "Email" },
+                {
+                  icon: Mail,
+                  label: profile.email,
+                  href: `mailto:${profile.email}`,
+                  name: "Email",
+                },
                 {
                   icon: Linkedin,
                   label: profile.linkedinLabel,
@@ -502,7 +502,13 @@ function Portfolio() {
                 placeholder={t.contact.messagePlaceholder}
               />
             </div>
-            <Button type="submit" size="lg" variant="outline" className="rounded-full" disabled={sending}>
+            <Button
+              type="submit"
+              size="lg"
+              variant="outline"
+              className="rounded-full"
+              disabled={sending}
+            >
               {sending ? t.contact.sending : t.contact.send}
             </Button>
           </form>

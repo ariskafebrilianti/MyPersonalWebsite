@@ -1,35 +1,10 @@
-// --- 1. Import Gambar Ecommerce (3) ---
+// Screenshots for the portfolio projects that currently have project-specific visuals.
 import ecommerce1 from "@/assets/ecommerce-1.jpg";
 import ecommerce2 from "@/assets/ecommerce-2.jpg";
 import ecommerce3 from "@/assets/ecommerce-3.jpg";
-
-// --- 2. Import Gambar Salaries (2) ---
-import salaries1 from "@/assets/salaries-1.jpg";
-import salaries2 from "@/assets/salaries-2.jpg";
-
-// --- 3. Import Gambar TWP90 (3) ---
 import twp90_1 from "@/assets/twp90-1.jpg";
 import twp90_2 from "@/assets/twp90-2.jpg";
 import twp90_3 from "@/assets/twp90-3.jpg";
-
-// --- 4. Import Gambar WebGIS Rice (3) ---
-import webgis1 from "@/assets/webgis-1.jpg";
-import webgis2 from "@/assets/webgis-2.jpg";
-import webgis3 from "@/assets/webgis-3.jpg";
-
-// --- 5. Import Gambar Kanban (3) ---
-import kanban1 from "@/assets/kanban-1.jpg";
-import kanban2 from "@/assets/kanban-2.jpg";
-import kanban3 from "@/assets/kanban-3.jpg";
-
-// --- 6. Import Gambar REST API (2) ---
-import restApi1 from "@/assets/rest-api-1.jpg";
-import restApi2 from "@/assets/rest-api-2.jpg";
-
-// --- 7. Import Gambar RMU Profile (3) ---
-import rmu1 from "@/assets/rmu-1.jpg";
-import rmu2 from "@/assets/rmu-2.jpg";
-import rmu3 from "@/assets/rmu-3.jpg";
 
 export type Lang = "en" | "id";
 
@@ -47,12 +22,7 @@ export const profile = {
 /** Swap these with real screenshots – order defines carousel order. */
 export const projectImages: Record<string, string[]> = {
   ecommerce: [ecommerce1, ecommerce2, ecommerce3],
-  salaries: [salaries1, salaries2],
   twp90: [twp90_1, twp90_2, twp90_3],
-  "webgis-rice": [webgis1, webgis2, webgis3],
-  kanban: [kanban1, kanban2, kanban3],
-  "rest-api": [restApi1, restApi2],
-  "rmu-profile": [rmu1, rmu2, rmu3],
 };
 
 export type ProjectCategory = "data" | "frontend";
@@ -70,10 +40,20 @@ export type Project = {
   stack: string[];
   demoUrl?: string;
   driveUrl?: string;
+  repoUrl?: string;
+  videoUrl?: string;
+  docsUrl?: string;
 };
 
 export type Dictionary = {
-  nav: { home: string; about: string; education: string; experience: string; portfolio: string; contact: string };
+  nav: {
+    home: string;
+    about: string;
+    education: string;
+    experience: string;
+    portfolio: string;
+    contact: string;
+  };
   langLabel: string;
   hero: {
     heading: string;
@@ -96,11 +76,25 @@ export type Dictionary = {
     hideDetail: string;
     slide: string;
     viewDemo: string;
-  viewDrive: string;
-    
+    viewDrive: string;
+    viewRepo: string;
+    viewVideo: string;
+    viewDocs: string;
+    previewTitle: string;
+    previewNote: string;
   };
-  about: { eyebrow: string; heading: string; text: string; stats: { value: string; label: string }[] };
-  skills: { eyebrow: string; heading: string; description: string; groups: { title: string; items: string[] }[] };
+  about: {
+    eyebrow: string;
+    heading: string;
+    text: string;
+    stats: { value: string; label: string }[];
+  };
+  skills: {
+    eyebrow: string;
+    heading: string;
+    description: string;
+    groups: { title: string; items: string[] }[];
+  };
   education: {
     eyebrow: string;
     heading: string;
@@ -150,7 +144,7 @@ export const content: Record<Lang, Dictionary> = {
       heading: "Ariska Febrilianti",
       tagline: "Data Analyst | Turning Raw Data into Business Decisions",
       subTagline:
-        "Complemented by a Frontend Web Development skillset — an added strength in building interactive dashboards and data visualizations.",
+        "SQL, Python, Power BI, and operations analytics — turning data into clear, decision-ready insights.",
       ctaPortfolio: "View Portfolio",
       ctaContact: "Contact Me",
       photoAlt: "Portrait cutout of Ariska Febrilianti",
@@ -167,54 +161,81 @@ export const content: Record<Lang, Dictionary> = {
       viewDetail: "View Details",
       hideDetail: "Hide Details",
       slide: "Slide",
-   viewDemo: "Live Demo / Web",
-    viewDrive: "View Drive Files",
+      viewDemo: "React Demo",
+      viewDrive: "View Drive Files",
+      viewRepo: "GitHub Repository",
+      viewVideo: "Video Walkthrough",
+      viewDocs: "Project Documentation",
+      previewTitle: "Project preview",
+      previewNote:
+        "Project-specific screenshots are not included yet. Use the repository, demo, or documentation links to explore the work.",
     },
     about: {
       eyebrow: "About",
       heading: "About Me",
-      text: "Data Analyst with hands-on experience auditing and processing large-scale commercial data across 10+ business units, detecting financial anomalies, and optimizing logistics operating costs by 15%–40% through data-driven vendor analysis and rate research. Skilled in SQL (CTEs, Window Functions, Aggregations), Python (Pandas, Seaborn), and advanced Excel (Power Query, Pivot Tables, Advanced Formulas) to clean, validate, and transform data into actionable insights. Holds a Data Analyst competency certification from BNSP (8 competency units). Complemented by Frontend Web Development skills (React.js, TypeScript, Tailwind CSS) and WebGIS expertise (Leaflet.js), adding value in building interactive dashboards and web-based data visualizations. Results-driven approach focused on measurable outcomes and business efficiency.",
+      text: "BNSP-certified Data Analyst with hands-on experience in operations data monitoring, settlement reconciliation, supplier pricing, and logistics analysis. My portfolio work covers sales-data profiling and ETL, SQL analytics, Power BI reporting, and customer-retention analysis. I work with SQL, Python (Pandas and NumPy), PostgreSQL, MySQL, Power BI, Power Query, Excel, and Google Sheets to make data more reliable and useful for business decisions.",
       stats: [
-        { value: "10+", label: "Business units audited" },
-        { value: "99%", label: "Commercial data accuracy" },
-        { value: "12–40%", label: "Logistics cost efficiency" },
-        { value: "8", label: "BNSP competency units" },
+        { value: "2,823", label: "Sales transactions analyzed" },
+        { value: "21 months", label: "Macroeconomic data integrated" },
+        { value: "49", label: "Fresh suppliers price-compared" },
+        { value: "12–15%", label: "Logistics savings vs. market rates" },
       ],
     },
     skills: {
       eyebrow: "Skills",
       heading: "Skills & Toolkit",
       description:
-        "End-to-end data analysis capability combined with the skills to build web-based interfaces and visualizations.",
+        "Practical analytics skills across data preparation, querying, reporting, and business-focused analysis.",
       groups: [
         {
-          title: "Data Analytics & BI",
+          title: "Analytics & Data Quality",
           items: [
-            "Data Cleansing",
             "Data Profiling",
-            "Cohort & Retention Analysis",
-            "Predictive Forecasting",
-            "KPI Tracking",
+            "Data Cleaning",
+            "Validation",
+            "Reconciliation",
+            "Exploratory Analysis",
+            "KPI Monitoring",
           ],
         },
         {
-          title: "Database & Querying",
-          items: ["SQL", "PostgreSQL", "MySQL", "CTEs", "Window Functions", "JOINs"],
+          title: "SQL & Databases",
+          items: [
+            "SQL",
+            "PostgreSQL / Supabase",
+            "MySQL",
+            "JOINs",
+            "CTEs",
+            "Window Functions",
+            "Relational Modeling",
+          ],
         },
         {
-          title: "Programming",
-          items: ["JavaScript (ES6+)", "TypeScript"],
+          title: "Python & ETL",
+          items: ["Python", "Pandas", "NumPy", "ETL Pipelines", "Jupyter Notebook", "unittest"],
         },
         {
-          title: "Visualization & Tools",
-          items: ["Advanced Excel", "Power BI", "Power Query", "Pivot Tables"],
+          title: "BI & Visualization",
+          items: [
+            "Power BI",
+            "DAX",
+            "Power Query",
+            "Microsoft Excel",
+            "Google Sheets",
+            "Streamlit",
+            "Plotly",
+          ],
         },
         {
-          title: "Frontend Development",
-          items: ["React.js", "Vite", "HTML5", "CSS3", "Tailwind CSS"],
+          title: "Customer & Product Analytics",
+          items: [
+            "Sales Analytics",
+            "Customer Segmentation",
+            "Cohort Analysis",
+            "Retention Analysis",
+            "Product Metrics",
+          ],
         },
-        { title: "Geospatial", items: ["WebGIS", "Leaflet.js", "OpenStreetMap API", "QGIS"] },
-        { title: "Other", items: ["Git/GitHub", "Figma", "Google Workspace", "Microsoft 365"] },
       ],
     },
     education: {
@@ -236,204 +257,140 @@ export const content: Record<Lang, Dictionary> = {
     },
     experience: {
       eyebrow: "Experience",
-      heading: "Work Experience",
+      heading: "Relevant Experience",
       items: [
         {
-          role: "Project Development Canvassing Fresh — Intern",
+          role: "Project Development Canvassing Fresh Intern — Operations Data & Logistics Analysis",
           company: "PT Trans Retail Indonesia (CT Corp)",
           period: "Nov 2025 – May 2026",
           points: [
-            "Audited commercial data across 10+ business units with 99% accuracy.",
-            "Analyzed 88 active vendors, cutting logistics costs by 12%–40%.",
-            "Standardized data structures across business units.",
-            "Managed a monitoring dashboard for 15+ external partners.",
+            "Monitored Google Sheets dashboards for 10+ regional business units and 15 external partners, tracking customer, sales-order, supplier, and logistics data.",
+            "Reconciled daily store settlement reports for Sumatra, Kalimantan, and Sulawesi against canvasser transaction data.",
+            "Compiled and compared fresh-product prices from 49 suppliers; reviewed logistics quotations across inter-island routes.",
+            "Contributed to vendor selection with logistics rates 12–15% below market-average comparisons.",
           ],
         },
         {
-          role: "Operations Support & WebGIS Developer",
+          role: "Technical Writer & System Documentation Specialist (Freelance)",
+          company: "Remote",
+          period: "Apr 2025 – Jun 2025",
+          points: [
+            "Co-authored 10 modules of system-use documentation for an enterprise Wi-Fi and networking service provider.",
+            "Mapped procedures, process flows, and responsible roles to make operational instructions clearer and more consistent.",
+          ],
+        },
+        {
+          role: "Operations & Data Analytics Support Intern",
           company: "RMU Teaching Industry UNSOED",
-          period: "Aug 2022 – Apr 2023",
+          period: "Aug 2022 – Dec 2022",
           points: [
-            "Built an interactive WebGIS platform (+30% supply chain efficiency).",
-            "Designed an inventory database (-15% stock anomalies).",
-            "Formulated procurement simulations that cut costs by up to 12%.",
-          ],
-        },
-        {
-          role: "General Secretary & Bureaucracy Staff",
-          company: "GAMAIS UNSOED",
-          period: "2021 – 2023",
-          points: [
-            "Designed the organization's digital archiving architecture.",
-            "Coordinated 5 departments and prepared Minutes of Meeting.",
+            "Structured distribution data for 17 regular customers, 5 grain suppliers, and 88 potential market points.",
+            "Tracked rice-processing, sales, and inventory records; reconciled physical stock counts with Excel records.",
+            "Built an Excel pricing simulation and supported cash-flow and financial-feasibility analysis.",
           ],
         },
       ],
     },
     portfolio: {
       eyebrow: "Portfolio",
-      heading: "Portfolio",
+      heading: "Selected Data Analytics Projects",
       description:
-        "Ordered from the projects most relevant to a Data Analyst role through to Frontend/WebGIS work. Click “View Details” to read the problem, methodology, and results.",
+        "Three projects focused on sales data systems, credit-risk reporting, and customer retention. Expand a project for its approach and findings.",
       projects: [
         {
-          id: "ecommerce",
-          title: "E-Commerce Sales & Customer Analytics",
+          id: "sales-system",
+          title: "End-to-End Sales Data Management & Analytics System",
           category: "data",
-          stackLine: "SQL, Python, Excel Dashboard",
-          driveUrl: "https://drive.google.com/drive/folders/1fyzFJmTJrM7OIlAQaeKUj87xGWwvVH8X?usp=drive_link",
+          stackLine: "Python · PostgreSQL · SQL · Streamlit · React",
+          repoUrl: "https://github.com/ariskafebrilianti/Sales-Data-Management-Analytics",
+          demoUrl: "https://ariskafebrilianti.github.io/Sales-Data-Management-Analytics/",
+          videoUrl: "https://youtu.be/4XnC_QUOfuA",
+          docsUrl:
+            "https://github.com/ariskafebrilianti/Sales-Data-Management-Analytics/tree/main/docs",
           overview:
-            "End-to-end analysis of international e-commerce retail transaction data totaling over £10M in gross sales, aimed at understanding transaction trends, customer segmentation, and product efficiency.",
+            "Independent portfolio project taking retail sales data through profiling, validation, ETL, relational storage, and analysis. The source dataset contains 2,823 transactions from Jan 2023–Dec 2025: 92 customers, 109 product codes, 7 categories, 73 cities, and 19 countries.",
           problem:
-            "Raw transaction data contained numerous anomalies — negative quantities (returns), missing CustomerID values, and a column structure not yet ready for analysis. The goal was to generate strategic business insights, particularly ahead of peak season.",
+            "Raw transaction data needed a structured, auditable path into analytics, with data-quality checks and source-to-target reconciliation before reporting.",
           methodology: [
-            "Data cleaning: handled negative quantities/returns, imputed missing CustomerID values, split transaction columns.",
-            "Cohort Retention Analysis using Python (Pandas & Seaborn) to map 12-month customer retention as a heatmap.",
-            "Interactive Excel dashboard: monthly sales trends, top 5 best-selling products, revenue contribution by region.",
+            "Profiled missing values, duplicates, data types, invalid records, date consistency, and product/category mappings with Python and Pandas.",
+            "Designed a PostgreSQL/Supabase schema for staging, customers, products, and transactions; implemented ETL, constraints, validation, and reconciliation.",
+            "Created six SQL views for sales KPIs, monthly trends, product and customer performance, geographic analysis, and deal-size analysis.",
+            "Built a local Streamlit app for transaction entry/history and analytics; the separate React demo uses browser local storage for sample data.",
+            "Added unittest coverage for the Faker-based synthetic transaction generator and a GitHub Actions workflow; these tests cover the generator, not the full application.",
           ],
           result:
-            "Identified the “Tables” sub-category as the largest profit loss contributor (-$17,725), the UK market accounting for over 85% of revenue, and recommended safety stock allocation for the best-selling product (“World War 2 Gliders”) ahead of peak season.",
+            "A documented end-to-end portfolio prototype connecting data quality checks, ETL, relational tables, SQL analysis, and interactive reporting. The Streamlit app runs locally; the public React demo is a standalone, read-only sample-data demonstration.",
           stack: [
+            "Python",
+            "Pandas",
+            "PostgreSQL / Supabase",
             "SQL",
-            "Python (Pandas, Seaborn, Matplotlib)",
-            "Excel Pivot Tables",
-            "Power Query",
+            "SQLAlchemy",
+            "Streamlit",
+            "Plotly",
+            "React",
+            "TypeScript",
+            "GitHub Actions",
           ],
-        },
-        {
-          id: "salaries",
-          title: "Data Science Salaries & Compensation Analysis",
-          category: "data",
-          stackLine: "SQL Analytics",
-          driveUrl: "https://drive.google.com/file/d/1Okp2Tsq96bxGZuj3uF--RgZjuiGVSfx2/view?usp=sharing",
-          overview:
-            "In-depth SQL query analysis on a global Data Science salary dataset to map compensation benchmarks.",
-          problem:
-            "Provide objective, data-driven compensation insights for data professionals and HR/recruitment teams, particularly for career planning and salary negotiation.",
-          methodology: [
-            "Data quality check: ensured data integrity by checking for NULL values across all variable columns.",
-            "Calculated average monthly salary for Data Analyst positions by experience level (Entry, Mid, Senior, Executive) and employment type (Full-time, Part-time, Contract).",
-            "Geographic arbitrage analysis: identified countries offering the highest compensation for entry–mid level positions.",
-            "Used Common Table Expressions (CTEs) and LEFT JOIN to measure year-over-year salary jumps from Mid to Senior level.",
-          ],
-          result:
-            "Delivered a clear salary mapping across experience levels and countries, supporting data-driven compensation benchmarking rather than assumption-based estimates.",
-          stack: ["SQL (PostgreSQL/MySQL)", "Data Aggregation", "CTEs", "Data Cleansing"],
         },
         {
           id: "twp90",
-          title: "Macroeconomic Dynamics & MSME Credit Risk Assessment (TWP90 Analytics)",
+          title: "Macroeconomic Dynamics & MSME Credit Risk (TWP90 Analytics)",
           category: "data",
-          stackLine: "Excel + MySQL + Power BI",
-          driveUrl: "https://drive.google.com/drive/folders/1eV_psvmHXOnPlDQzC9lhZ0Ygqu_xZckZ?usp=sharing",
+          stackLine: "Excel · Power Query · MySQL · Power BI",
+          driveUrl:
+            "https://drive.google.com/drive/folders/1eV_psvmHXOnPlDQzC9lhZ0Ygqu_xZckZ?usp=sharing",
           overview:
-            "Analysis of how macroeconomic conditions (BI Rate & inflation) affect credit default risk (TWP90 — 90+ day default rate) in Indonesia's P2P Lending fintech industry, using official OJK data from July 2024–March 2026.",
+            "A Power BI analytics project combining 21 months (Jul 2024–Mar 2026) of OJK P2P-lending indicators with Bank Indonesia policy-rate and BPS inflation data to monitor MSME credit-risk trends.",
           problem:
-            "The P2P Lending industry is a critical funding source for MSMEs, yet its credit quality is highly sensitive to macroeconomic fluctuations. This project measured that correlation and mapped credit risk geographically (by province) for risk mitigation.",
+            "The indicators came from different sources and formats. The project organized them into a consistent model so changes in credit quality and macroeconomic indicators could be monitored together.",
           methodology: [
-            "Data Extraction & Preprocessing (Excel/Power Query): cleaned raw OJK report data, handled missing values, unpivoted month-over-month structures, extracted YYYY-MM date formats.",
-            "Data Warehousing & Transformation (MySQL): built a relational database, joined macro-micro tables, created Views, calculated KPI metrics via structured queries.",
-            "Data Visualization & Dashboarding (Power BI): Star Schema data model, DAX calculations (YTD, MoM, threshold logic), interactive executive dashboard design.",
+            "Cleaned and reshaped monthly OJK reports with Excel and Power Query.",
+            "Transformed and joined datasets in MySQL, then developed structured views and KPI queries.",
+            "Modeled the reporting layer as a Power BI star schema and created DAX measures for YTD, month-over-month, and threshold monitoring.",
           ],
           objectives: [
-            "Measure national credit stability through TWP90 & TKB90 trends.",
-            "Evaluate the impact of interest rates & inflation on TWP90 fluctuations.",
-            "Analyze funding absorption in productive (MSME) vs. consumptive sectors.",
-            "Regional risk mapping — identify provinces with the highest credit risk.",
+            "Monitor TWP90 and TKB90 trends alongside the BI Rate and inflation.",
+            "Compare productive-sector and consumptive-sector financing indicators.",
+            "Track sector and industry movements for potential risk signals.",
           ],
           result:
-            "Produced an end-to-end executive dashboard linking macroeconomic indicators to credit quality, plus a province-level risk map as a basis for mitigating MSME funding risk.",
+            "The analysis observed TWP90 rising from 2.49% to about 3.2% while the BI Rate fell from 6.25% to 4.75%; this is a trend comparison, not a causal finding. It also flagged a decline in productive-sector financing share from 33.36% to 16.61% and a decrease in active P2P entities from 90 to 86–88.",
           stack: ["Microsoft Excel", "Power Query", "MySQL", "Power BI", "DAX", "Star Schema"],
         },
         {
-          id: "webgis-rice",
-          title: "WebGIS Rice Distribution & Supply Chain Mapping System",
-          category: "frontend",
-          stackLine: "JavaScript, Leaflet.js, QGIS",
-          demoUrl: "https://ariskafebrilianti.github.io/webgis/",
+          id: "ecommerce",
+          title: "E-Commerce Customer Retention Analysis",
+          category: "data",
+          stackLine: "Python · Pandas · NumPy · Seaborn",
+          driveUrl:
+            "https://drive.google.com/drive/folders/1fyzFJmTJrM7OIlAQaeKUj87xGWwvVH8X?usp=drive_link",
           overview:
-            "An interactive WebGIS platform mapping and analyzing the rice supply chain and distribution network of RMU Teaching Industry UNSOED in the Banyumas region, covering 20+ consumers, 5 distributors, and 88 suppliers.",
+            "Customer-cohort analysis of international e-commerce transactions representing more than GBP 10 million in gross sales, focused on post-purchase retention patterns.",
           problem:
-            "A spatial-data-driven visual tool was needed to support more efficient, location-based distribution decisions rather than manual estimation.",
+            "Transaction-level activity alone does not show whether customers return over time. Cohort analysis was used to compare retention by acquisition month and identify when engagement drops.",
           methodology: [
-            "Geospatial mapping of consumption points, traditional markets, and modern retail outlets.",
-            "Buffer & reach analysis with a 1 km radius to measure market penetration potential.",
-            "Distance & route calculation from suppliers to the milling center to estimate shipping costs.",
+            "Prepared transaction data with Python, Pandas, and NumPy.",
+            "Assigned customers to acquisition-month cohorts and calculated Month 0–Month 12 retention.",
+            "Visualized cohort behavior with Seaborn heatmaps in Google Colab.",
           ],
           result:
-            "Improved supply chain analysis efficiency by up to 30%, achieved 90% location tracking accuracy, and helped reduce vendor logistics costs by up to 12%.",
-          stack: ["JavaScript", "Leaflet.js", "OpenStreetMap API", "QGIS"],
-        },
-        {
-          id: "kanban",
-          title: "Interactive Kanban Task Management Application",
-          category: "frontend",
-          stackLine: "React.js, Vite, TypeScript",
-          demoUrl: "https://ariskafebrilianti.github.io/Kanban-App/",
-          overview:
-            "An interactive task management (to-do list) application built as a Single Page Application (SPA) to support workflow efficiency and real-time project progress tracking.",
-          problem:
-            "Provide a simple yet functional tool for personal/team task management without the complexity of enterprise-grade applications.",
-          methodology: [
-            "Task creation with deadlines and descriptions.",
-            "Progress status board: Not Started, In Progress, Review/Waiting, Completed.",
-            "Responsive design and a clean interface.",
-            "Component unit testing.",
-          ],
-          result:
-            "A more traceable workflow with a lightweight, responsive interface that is easy to use across devices.",
-          stack: ["React.js", "Vite", "TypeScript/JavaScript", "CSS Modules"],
-        },
-        {
-          id: "rest-api",
-          title: "Dynamic REST API Integration Apps (Get Pokemon & Get Pikachu)",
-          category: "frontend",
-          stackLine: "JavaScript ES6+, REST API",
-          demoUrl: "https://ariskafebrilianti.github.io/getPokemon/",
-          overview:
-            "A series of lightweight frontend web applications designed to test external REST API integration and dynamic DOM manipulation.",
-          problem:
-            "Practice and demonstrate the ability to connect a frontend to external data asynchronously — a foundational skill for future real-time data dashboard integrations.",
-          methodology: [
-            "Asynchronous data fetching (Fetch API/AJAX) from public databases.",
-            "Dynamic data rendering using array looping for character cards.",
-            "Interactive visual feedback (loading state) on button actions.",
-          ],
-          result:
-            "Stable API integration with dynamic rendering and clear visual feedback for users.",
-          stack: ["JavaScript (ES6+)", "HTML5", "CSS3", "RESTful API Integration"],
-        },
-        {
-          id: "rmu-profile",
-          title: "RMU UNSOED Company Profile Website",
-          category: "frontend",
-          stackLine: "HTML5, CSS3, JavaScript, Figma",
-          demoUrl: "https://ariskafebrilianti.github.io/TeachingIndustryUNSOED/",
-          overview:
-            "A responsive company profile website introducing products, post-harvest operations, and store locations for RMU Teaching Industry UNSOED.",
-          problem:
-            "The company needed a professional digital presence to reach a wider customer and business partner base.",
-          methodology: [
-            "Engaging hero section with structured navigation (About, Products, Store, Contact).",
-            "Product catalog gallery integrated with social media and a Google Maps store location.",
-            "Optimal cross-browser display on both desktop and mobile.",
-          ],
-          result:
-            "A professional, responsive digital presence that makes it easy for customers to find products and store locations.",
-          stack: ["HTML5", "CSS3", "JavaScript", "Figma (UI/UX Prototyping)"],
+            "Retention peaked in Month 1 at roughly 20–38% before dropping sharply. The December 2010 cohort was the most consistent; the analysis suggested testing re-engagement or loyalty campaigns in Months 2–3.",
+          stack: ["Python", "Pandas", "NumPy", "Seaborn", "Google Colab"],
         },
       ],
     },
     certifications: {
       eyebrow: "Certifications",
-      heading: "Certifications & Training",
+      heading: "Data & Professional Certifications",
       items: [
-        { title: "BNSP Data Analyst Certification", detail: "8 competency units" },
-        { title: "KEMNAKER RI Internship Certificate", detail: "Excellent rating" },
-        { title: "Frontend Developer Course", detail: "Progate" },
-        { title: "AI for Work & Career Readiness", detail: "Google / Hacktiv8" },
+        { title: "BNSP Data Analyst Competency Certificate", detail: "8 competency units" },
         { title: "Data Analytics & Business Metrics Series", detail: "MySkill" },
-        { title: "Excel Advanced Series", detail: "MySkill" },
+        { title: "Advanced Excel Series", detail: "MySkill" },
+        {
+          title: "KEMNAKER RI Graduate Internship Certificate",
+          detail: "Excellent performance rating",
+        },
       ],
     },
     contact: {
@@ -471,9 +428,9 @@ export const content: Record<Lang, Dictionary> = {
     langLabel: "IND",
     hero: {
       heading: "Ariska Febrilianti",
-      tagline: "Data Analyst | Mengubah Data Mentah Menjadi Keputusan Bisnis",
+      tagline: "Data Analyst | Mengubah Data Menjadi Keputusan Bisnis",
       subTagline:
-        "Dilengkapi skillset Frontend Web Developer sebagai nilai tambah dalam membangun dashboard & visualisasi data interaktif.",
+        "SQL, Python, Power BI, dan analisis operasional untuk mengubah data menjadi insight yang jelas dan siap digunakan.",
       ctaPortfolio: "Lihat Portofolio",
       ctaContact: "Hubungi Saya",
       photoAlt: "Foto potret Ariska Febrilianti",
@@ -482,62 +439,89 @@ export const content: Record<Lang, Dictionary> = {
       categoryData: "Data Analytics",
       categoryFrontend: "Frontend / WebGIS",
       overview: "Ringkasan",
-      problem: "Problem & Tujuan",
-      methodology: "Metodologi & Fitur",
-      objectives: "Tujuan Bisnis & Analitis",
+      problem: "Masalah & Tujuan",
+      methodology: "Metodologi & Implementasi",
+      objectives: "Tujuan Analitis",
       result: "Hasil",
       stack: "Tech Stack",
       viewDetail: "Lihat Detail",
-      hideDetail: "Sembunyikan Detail",
+      hideDetail: "Tutup Detail",
       slide: "Slide",
-      viewDemo: "Lihat Demo / Web",
-    viewDrive: "Lihat Berkas Drive",
+      viewDemo: "Demo React",
+      viewDrive: "Lihat Berkas Drive",
+      viewRepo: "Repositori GitHub",
+      viewVideo: "Video Demo",
+      viewDocs: "Dokumentasi Proyek",
+      previewTitle: "Pratinjau proyek",
+      previewNote:
+        "Screenshot khusus proyek ini belum ditampilkan. Buka repositori, demo, atau dokumentasi untuk melihat detail proyek.",
     },
     about: {
       eyebrow: "Tentang",
       heading: "Tentang Saya",
-      text: "Data Analyst dengan pengalaman langsung mengaudit dan mengolah data komersial skala besar di lebih dari 10 unit bisnis, mendeteksi anomali finansial, serta mengoptimalkan biaya operasional logistik hingga 15%–40% melalui analisis vendor dan riset rate berbasis data. Terbiasa bekerja dengan SQL (CTE, Window Functions, Aggregation), Python (Pandas, Seaborn), dan Excel tingkat lanjut (Power Query, Pivot Table, Advanced Formula) untuk membersihkan, memvalidasi, dan memvisualisasikan data menjadi insight yang actionable. Memegang sertifikasi kompetensi Analis Data dari BNSP (8 unit kompetensi). Dilengkapi kemampuan Frontend Web Development (React.js, TypeScript, Tailwind CSS) dan WebGIS (Leaflet.js) yang memberi nilai tambah dalam membangun dashboard interaktif dan visualisasi data berbasis web. Pendekatan kerja berorientasi pada hasil terukur dan efisiensi bisnis.",
+      text: "Data Analyst bersertifikasi BNSP dengan pengalaman langsung dalam pemantauan data operasional, rekonsiliasi settlement, perbandingan harga pemasok, dan analisis logistik. Proyek portofolio saya mencakup profiling dan ETL data penjualan, analisis SQL, pelaporan Power BI, serta analisis retensi pelanggan. Saya menggunakan SQL, Python (Pandas dan NumPy), PostgreSQL, MySQL, Power BI, Power Query, Excel, dan Google Sheets untuk membuat data lebih andal dan berguna dalam pengambilan keputusan bisnis.",
       stats: [
-        { value: "10+", label: "Unit bisnis diaudit" },
-        { value: "99%", label: "Akurasi data komersial" },
-        { value: "12–40%", label: "Efisiensi biaya logistik" },
-        { value: "8", label: "Unit kompetensi BNSP" },
+        { value: "2.823", label: "Transaksi penjualan dianalisis" },
+        { value: "21 bulan", label: "Data makroekonomi diintegrasikan" },
+        { value: "49", label: "Pemasok produk segar dibandingkan" },
+        { value: "12–15%", label: "Penghematan logistik vs. harga pasar" },
       ],
     },
     skills: {
       eyebrow: "Keahlian",
       heading: "Keahlian & Toolkit",
       description:
-        "Kombinasi kemampuan analisis data end-to-end dengan keterampilan membangun antarmuka dan visualisasi berbasis web.",
+        "Kemampuan analitik praktis dari persiapan dan validasi data hingga query, pelaporan, dan analisis bisnis.",
       groups: [
         {
-          title: "Data Analytics & BI",
+          title: "Analitik & Kualitas Data",
           items: [
-            "Data Cleansing",
             "Data Profiling",
-            "Cohort & Retention Analysis",
-            "Predictive Forecasting",
-            "KPI Tracking",
+            "Data Cleaning",
+            "Validasi",
+            "Rekonsiliasi",
+            "Exploratory Analysis",
+            "Pemantauan KPI",
           ],
         },
         {
-          title: "Database & Query",
-          items: ["SQL", "PostgreSQL", "MySQL", "CTE", "Window Functions", "JOIN"],
+          title: "SQL & Database",
+          items: [
+            "SQL",
+            "PostgreSQL / Supabase",
+            "MySQL",
+            "JOIN",
+            "CTE",
+            "Window Functions",
+            "Relational Modeling",
+          ],
         },
         {
-          title: "Pemrograman",
-          items: ["JavaScript (ES6+)", "TypeScript", "Python (Pandas, Seaborn)"],
+          title: "Python & ETL",
+          items: ["Python", "Pandas", "NumPy", "ETL Pipeline", "Jupyter Notebook", "unittest"],
         },
         {
-          title: "Visualisasi & Tools",
-          items: ["Excel Advanced", "Power BI", "Power Query", "Pivot Table"],
+          title: "BI & Visualisasi",
+          items: [
+            "Power BI",
+            "DAX",
+            "Power Query",
+            "Microsoft Excel",
+            "Google Sheets",
+            "Streamlit",
+            "Plotly",
+          ],
         },
         {
-          title: "Frontend Development",
-          items: ["React.js", "Vite", "HTML5", "CSS3", "Tailwind CSS"],
+          title: "Analitik Pelanggan & Produk",
+          items: [
+            "Sales Analytics",
+            "Customer Segmentation",
+            "Cohort Analysis",
+            "Retention Analysis",
+            "Product Metrics",
+          ],
         },
-        { title: "Geospasial", items: ["WebGIS", "Leaflet.js", "OpenStreetMap API", "QGIS"] },
-        { title: "Lainnya", items: ["Git/GitHub", "Figma", "Google Workspace", "Microsoft 365"] },
       ],
     },
     education: {
@@ -559,199 +543,140 @@ export const content: Record<Lang, Dictionary> = {
     },
     experience: {
       eyebrow: "Pengalaman",
-      heading: "Pengalaman Kerja",
+      heading: "Pengalaman Relevan",
       items: [
         {
-          role: "Project Development Canvassing Fresh — Intern",
+          role: "Project Development Canvassing Fresh Intern — Analisis Data Operasional & Logistik",
           company: "PT Trans Retail Indonesia (CT Corp)",
           period: "Nov 2025 – Mei 2026",
           points: [
-            "Audit data komersial pada 10+ unit bisnis dengan tingkat akurasi 99%.",
-            "Analisis 88 vendor aktif yang memangkas biaya logistik 12%–40%.",
-            "Standardisasi struktur data lintas unit bisnis.",
-            "Kelola dashboard pemantauan untuk 15+ mitra eksternal.",
+            "Memantau dashboard Google Sheets untuk 10+ unit bisnis regional dan 15 mitra eksternal, mencakup data pelanggan, pesanan, pemasok, dan logistik.",
+            "Merekonsiliasi laporan settlement harian toko di Sumatra, Kalimantan, dan Sulawesi dengan data transaksi canvasser.",
+            "Mengompilasi dan membandingkan harga produk segar dari 49 pemasok serta meninjau penawaran logistik antarpulau.",
+            "Berkontribusi pada pemilihan vendor dengan tarif logistik 12–15% di bawah pembanding harga pasar.",
           ],
         },
         {
-          role: "Operations Support & WebGIS Developer",
+          role: "Technical Writer & System Documentation Specialist (Freelance)",
+          company: "Remote",
+          period: "Apr 2025 – Jun 2025",
+          points: [
+            "Menulis bersama 10 modul dokumentasi penggunaan sistem untuk penyedia layanan Wi-Fi enterprise dan jaringan.",
+            "Memetakan prosedur, alur proses, dan penanggung jawab untuk memperjelas serta menyeragamkan instruksi operasional.",
+          ],
+        },
+        {
+          role: "Operations & Data Analytics Support Intern",
           company: "RMU Teaching Industry UNSOED",
-          period: "Agu 2022 – Apr 2023",
+          period: "Agu 2022 – Des 2022",
           points: [
-            "Membangun platform WebGIS interaktif (efisiensi rantai pasok +30%).",
-            "Membangun database inventaris (anomali stok -15%).",
-            "Menyusun simulasi procurement yang menekan biaya hingga 12%.",
-          ],
-        },
-        {
-          role: "Sekretaris Umum & Staf Birokestari",
-          company: "GAMAIS UNSOED",
-          period: "2021 – 2023",
-          points: [
-            "Merancang arsitektur pengarsipan digital organisasi.",
-            "Koordinasi 5 departemen dan penyusunan Minutes of Meeting.",
+            "Menyusun data distribusi untuk 17 pelanggan reguler, 5 pemasok gabah, dan 88 titik pasar potensial.",
+            "Mencatat proses pengolahan, penjualan, dan persediaan; mencocokkan stok fisik dengan catatan Excel.",
+            "Membuat simulasi harga berbasis Excel serta mendukung analisis arus kas dan kelayakan finansial.",
           ],
         },
       ],
     },
     portfolio: {
       eyebrow: "Portofolio",
-      heading: "Portofolio",
+      heading: "Pilihan Proyek Data Analytics",
       description:
-        "Disusun dari proyek paling relevan untuk peran Data Analyst menuju proyek Frontend/WebGIS. Klik “Lihat Detail” untuk membaca problem, metodologi, dan hasilnya.",
+        "Tiga proyek yang berfokus pada sistem data penjualan, pelaporan risiko kredit, dan retensi pelanggan. Buka detail proyek untuk melihat pendekatan dan temuannya.",
       projects: [
         {
-          id: "ecommerce",
-          title: "E-Commerce Sales & Customer Analytics",
+          id: "sales-system",
+          title: "End-to-End Sales Data Management & Analytics System",
           category: "data",
-          stackLine: "SQL, Python, Excel Dashboard",
-          driveUrl: "https://drive.google.com/drive/folders/1fyzFJmTJrM7OIlAQaeKUj87xGWwvVH8X?usp=drive_link",
+          stackLine: "Python · PostgreSQL · SQL · Streamlit · React",
+          repoUrl: "https://github.com/ariskafebrilianti/Sales-Data-Management-Analytics",
+          demoUrl: "https://ariskafebrilianti.github.io/Sales-Data-Management-Analytics/",
+          videoUrl: "https://youtu.be/4XnC_QUOfuA",
+          docsUrl:
+            "https://github.com/ariskafebrilianti/Sales-Data-Management-Analytics/tree/main/docs",
           overview:
-            "Analisis end-to-end data transaksi e-commerce ritel internasional dengan total gross sales lebih dari £10 juta, untuk memahami tren transaksi, segmentasi pelanggan, dan efisiensi produk.",
+            "Proyek portofolio independen yang mengolah data penjualan ritel dari profiling, validasi, ETL, penyimpanan relasional, hingga analisis. Dataset sumber berisi 2.823 transaksi periode Jan 2023–Des 2025: 92 pelanggan, 109 kode produk, 7 kategori, 73 kota, dan 19 negara.",
           problem:
-            "Dataset transaksi mentah memiliki banyak anomali — kuantitas minus (retur), missing values pada CustomerID, dan struktur kolom yang belum siap dianalisis. Tujuannya menghasilkan insight strategis untuk pengambilan keputusan bisnis, khususnya menjelang peak season.",
+            "Data transaksi mentah memerlukan alur yang terstruktur dan dapat ditelusuri menuju analitik, termasuk pemeriksaan kualitas data dan rekonsiliasi sebelum pelaporan.",
           methodology: [
-            "Data cleaning: menangani nilai kuantitas minus/retur, imputasi missing values pada CustomerID, pemisahan kolom transaksi.",
-            "Cohort Retention Analysis menggunakan Python (Pandas & Seaborn) untuk memetakan retensi pelanggan selama 12 bulan dalam bentuk heatmap.",
-            "Dashboard Excel interaktif: tren penjualan bulanan, top 5 produk best seller, kontribusi revenue per wilayah.",
+            "Memprofilkan nilai kosong, duplikasi, tipe data, catatan tidak valid, konsistensi tanggal, serta pemetaan produk/kategori dengan Python dan Pandas.",
+            "Merancang skema PostgreSQL/Supabase untuk staging, pelanggan, produk, dan transaksi; menerapkan ETL, constraint, validasi, dan rekonsiliasi.",
+            "Membuat enam SQL view untuk KPI penjualan, tren bulanan, performa produk dan pelanggan, analisis geografis, serta deal size.",
+            "Membangun aplikasi Streamlit lokal untuk input/riwayat transaksi dan analitik; demo React terpisah memakai local storage browser untuk data contoh.",
+            "Menambahkan unittest untuk generator transaksi sintetis berbasis Faker dan workflow GitHub Actions; pengujian ini mencakup generator, bukan seluruh aplikasi.",
           ],
           result:
-            "Mengidentifikasi sub-kategori “Tables” sebagai kontributor kerugian terbesar (-$17.725), pasar UK menyumbang lebih dari 85% revenue, serta rekomendasi alokasi safety stock untuk produk best seller (“World War 2 Gliders”) menjelang peak season.",
-          stack: ["SQL", "Python (Pandas, Seaborn, Matplotlib)", "Excel Pivot Table", "Power Query"],
-        },
-        {
-          id: "salaries",
-          title: "Data Science Salaries & Compensation Analysis",
-          category: "data",
-          stackLine: "SQL Analytics",
-          driveUrl: "https://drive.google.com/file/d/1Okp2Tsq96bxGZuj3uF--RgZjuiGVSfx2/view?usp=sharing",
-          overview:
-            "Analisis kueri SQL mendalam pada dataset gaji industri Data Science global untuk memetakan benchmark kompensasi.",
-          problem:
-            "Memberikan wawasan kompensasi yang objektif dan berbasis data bagi profesional data maupun tim HR/rekrutmen, khususnya untuk perencanaan jenjang karier dan negosiasi gaji.",
-          methodology: [
-            "Data quality check: memastikan integritas data dari NULL values di seluruh kolom variabel.",
-            "Menghitung rata-rata gaji bulanan posisi Data Analyst berdasarkan experience level (Entry, Mid, Senior, Executive) dan jenis employment (Full-time, Part-time, Contract).",
-            "Geographic arbitrage analysis: mengidentifikasi negara dengan kompensasi tertinggi untuk posisi entry–mid level.",
-            "Menggunakan Common Table Expressions (CTE) dan LEFT JOIN untuk mengukur lonjakan kenaikan gaji dari tingkat Mid ke Senior antar tahun.",
+            "Prototipe portofolio end-to-end yang terdokumentasi, menghubungkan pemeriksaan kualitas data, ETL, tabel relasional, analisis SQL, dan pelaporan interaktif. Aplikasi Streamlit berjalan lokal; demo React publik adalah demonstrasi mandiri berbasis data contoh dan bersifat read-only.",
+          stack: [
+            "Python",
+            "Pandas",
+            "PostgreSQL / Supabase",
+            "SQL",
+            "SQLAlchemy",
+            "Streamlit",
+            "Plotly",
+            "React",
+            "TypeScript",
+            "GitHub Actions",
           ],
-          result:
-            "Menyajikan pemetaan gaji yang jelas antar level pengalaman dan negara, membantu benchmarking kompensasi berbasis data aktual, bukan asumsi.",
-          stack: ["SQL (PostgreSQL/MySQL)", "Data Aggregation", "CTE", "Data Cleansing"],
         },
         {
           id: "twp90",
-          title: "Macroeconomic Dynamics & MSME Credit Risk Assessment (TWP90 Analytics)",
+          title: "Macroeconomic Dynamics & MSME Credit Risk (TWP90 Analytics)",
           category: "data",
-          stackLine: "Excel + MySQL + Power BI",
-          driveUrl: "https://drive.google.com/drive/folders/1eV_psvmHXOnPlDQzC9lhZ0Ygqu_xZckZ?usp=sharing",
+          stackLine: "Excel · Power Query · MySQL · Power BI",
+          driveUrl:
+            "https://drive.google.com/drive/folders/1eV_psvmHXOnPlDQzC9lhZ0Ygqu_xZckZ?usp=sharing",
           overview:
-            "Analisis pengaruh kondisi ekonomi makro (BI Rate & inflasi) terhadap tingkat risiko kredit macet (TWP90 — Tingkat Wanprestasi >90 hari) pada industri Fintech P2P Lending di Indonesia, menggunakan data resmi OJK periode Juli 2024–Maret 2026.",
+            "Proyek analitik Power BI yang menggabungkan 21 bulan data indikator P2P lending OJK (Jul 2024–Mar 2026) dengan BI Rate dan inflasi BPS untuk memantau tren risiko kredit UMKM.",
           problem:
-            "Industri P2P Lending menjadi sumber pendanaan penting bagi UMKM, namun kualitas kreditnya sangat rentan terhadap fluktuasi makroekonomi. Proyek ini mengukur sejauh mana korelasi tersebut, sekaligus memetakan risiko kredit secara geografis (per provinsi) untuk mitigasi risiko.",
+            "Indikator berasal dari sumber dan format berbeda. Proyek ini menyusunnya ke dalam model yang konsisten agar perubahan kualitas kredit dan indikator makroekonomi dapat dipantau bersama.",
           methodology: [
-            "Data Extraction & Preprocessing (Excel/Power Query): cleaning data mentah laporan OJK, penanganan missing values, unpivoting struktur data antar-bulan, ekstraksi format tanggal YYYY-MM.",
-            "Data Warehousing & Transformation (MySQL): membangun relational database, JOIN antar tabel makro-mikro, membuat Views, kalkulasi KPI metrics via query terstruktur.",
-            "Data Visualization & Dashboarding (Power BI): pemodelan data Star Schema, kalkulasi DAX (YTD, MoM, threshold logic), perancangan Interactive Executive Dashboard.",
+            "Membersihkan dan mengubah struktur laporan bulanan OJK menggunakan Excel dan Power Query.",
+            "Mentransformasi dan menggabungkan dataset di MySQL, lalu membuat view dan query KPI terstruktur.",
+            "Menyusun model star schema di Power BI dan membuat measure DAX untuk pemantauan YTD, month-over-month, dan ambang batas.",
           ],
           objectives: [
-            "Mengukur stabilitas kredit nasional lewat tren TWP90 & TKB90.",
-            "Evaluasi dampak suku bunga & inflasi terhadap fluktuasi rasio TWP90.",
-            "Analisis penyerapan pendanaan sektor produktif (UMKM) vs konsumtif.",
-            "Regional risk mapping — mengidentifikasi provinsi dengan risiko kredit tertinggi.",
+            "Memantau tren TWP90 dan TKB90 bersama BI Rate dan inflasi.",
+            "Membandingkan indikator pembiayaan sektor produktif dan konsumtif.",
+            "Melacak pergerakan sektor dan industri sebagai sinyal risiko potensial.",
           ],
           result:
-            "Menghasilkan executive dashboard end-to-end yang menghubungkan indikator makroekonomi dengan kualitas kredit, serta peta risiko per provinsi sebagai dasar mitigasi risiko pendanaan UMKM.",
+            "Analisis mengamati kenaikan TWP90 dari 2,49% menjadi sekitar 3,2% saat BI Rate turun dari 6,25% ke 4,75%; ini merupakan perbandingan tren, bukan kesimpulan sebab-akibat. Analisis juga menandai penurunan porsi pembiayaan produktif dari 33,36% ke 16,61% dan jumlah entitas P2P aktif dari 90 menjadi 86–88.",
           stack: ["Microsoft Excel", "Power Query", "MySQL", "Power BI", "DAX", "Star Schema"],
         },
         {
-          id: "webgis-rice",
-          title: "WebGIS Rice Distribution & Supply Chain Mapping System",
-          category: "frontend",
-          stackLine: "JavaScript, Leaflet.js, QGIS",
-          demoUrl: "https://ariskafebrilianti.github.io/webgis/",
+          id: "ecommerce",
+          title: "E-Commerce Customer Retention Analysis",
+          category: "data",
+          stackLine: "Python · Pandas · NumPy · Seaborn",
+          driveUrl:
+            "https://drive.google.com/drive/folders/1fyzFJmTJrM7OIlAQaeKUj87xGWwvVH8X?usp=drive_link",
           overview:
-            "Platform WebGIS interaktif untuk memetakan dan menganalisis rantai pasok serta distribusi beras RMU Teaching Industry UNSOED di wilayah Banyumas, mencakup 20+ konsumen, 5 distributor, dan 88 supplier.",
+            "Analisis cohort pelanggan dari transaksi e-commerce internasional dengan gross sales lebih dari GBP 10 juta, berfokus pada pola retensi setelah pembelian.",
           problem:
-            "Dibutuhkan alat visual berbasis data spasial untuk mendukung pengambilan keputusan distribusi yang lebih efisien dan berbasis lokasi, bukan estimasi manual.",
+            "Aktivitas transaksi saja belum menunjukkan apakah pelanggan kembali dari waktu ke waktu. Analisis cohort digunakan untuk membandingkan retensi berdasarkan bulan akuisisi dan melihat kapan keterlibatan pelanggan menurun.",
           methodology: [
-            "Geospatial mapping titik konsumsi, pasar tradisional, dan ritel modern.",
-            "Buffer & reach analysis dengan radius 1 km untuk mengukur potensi penetrasi pasar.",
-            "Kalkulasi jarak & rute dari supplier ke pusat penggilingan untuk estimasi biaya pengiriman.",
+            "Menyiapkan data transaksi dengan Python, Pandas, dan NumPy.",
+            "Mengelompokkan pelanggan berdasarkan bulan akuisisi dan menghitung retensi Month 0–Month 12.",
+            "Memvisualisasikan perilaku cohort dengan heatmap Seaborn di Google Colab.",
           ],
           result:
-            "Meningkatkan efisiensi analisis rantai pasok hingga 30%, akurasi pelacakan lokasi mencapai 90%, dan membantu efisiensi biaya logistik vendor hingga 12%.",
-          stack: ["JavaScript", "Leaflet.js", "OpenStreetMap API", "QGIS"],
-        },
-        {
-          id: "kanban",
-          title: "Interactive Kanban Task Management Application",
-          category: "frontend",
-          stackLine: "React.js, Vite, TypeScript",
-          demoUrl: "https://ariskafebrilianti.github.io/Kanban-App/",
-          overview:
-            "Aplikasi manajemen tugas (to-do list) interaktif berbasis Single Page Application (SPA) untuk membantu efisiensi alur kerja dan pelacakan progres proyek secara real-time.",
-          problem:
-            "Menyediakan tools sederhana namun fungsional untuk manajemen task pribadi/tim tanpa kompleksitas aplikasi enterprise.",
-          methodology: [
-            "Penambahan tugas lengkap dengan deadline dan deskripsi.",
-            "Board status progres: Not Started, In Progress, Review/Waiting, Completed.",
-            "Desain responsif dan antarmuka bersih.",
-            "Pengujian unit komponen.",
-          ],
-          result:
-            "Alur kerja yang lebih terlacak dengan antarmuka ringan, responsif, dan mudah dipakai lintas perangkat.",
-          stack: ["React.js", "Vite", "TypeScript/JavaScript", "CSS Modules"],
-        },
-        {
-          id: "rest-api",
-          title: "Dynamic REST API Integration Apps (Get Pokemon & Get Pikachu)",
-          category: "frontend",
-          stackLine: "JavaScript ES6+, REST API",
-          demoUrl: "https://ariskafebrilianti.github.io/getPokemon/",
-          overview:
-            "Serial aplikasi web frontend ringan yang dirancang untuk menguji integrasi REST API eksternal dan manipulasi DOM secara dinamis.",
-          problem:
-            "Melatih dan mendemonstrasikan kemampuan menghubungkan frontend dengan data eksternal secara asynchronous — skill dasar penting untuk integrasi dashboard data real-time di masa depan.",
-          methodology: [
-            "Pengambilan data asynchronous (Fetch API/AJAX) dari basis data publik.",
-            "Render data dinamis dengan teknik array looping untuk card karakter.",
-            "Feedback visual interaktif (loading state) saat aksi diklik.",
-          ],
-          result:
-            "Integrasi API yang stabil dengan rendering dinamis dan feedback visual yang jelas bagi pengguna.",
-          stack: ["JavaScript (ES6+)", "HTML5", "CSS3", "RESTful API Integration"],
-        },
-        {
-          id: "rmu-profile",
-          title: "RMU UNSOED Company Profile Website",
-          category: "frontend",
-          stackLine: "HTML5, CSS3, JavaScript, Figma",
-          demoUrl: "https://ariskafebrilianti.github.io/TeachingIndustryUNSOED/",
-          overview:
-            "Website profil perusahaan komersial yang responsif untuk memperkenalkan produk, operasional pascapanen, dan lokasi toko RMU Teaching Industry UNSOED.",
-          problem:
-            "Perusahaan membutuhkan kehadiran digital yang profesional untuk menjangkau pelanggan dan mitra bisnis secara lebih luas.",
-          methodology: [
-            "Hero section menarik dengan navigasi terstruktur (About, Products, Store, Contact).",
-            "Galeri katalog produk terintegrasi dengan media sosial dan Google Maps lokasi toko.",
-            "Tampilan cross-browser yang optimal di desktop maupun mobile.",
-          ],
-          result:
-            "Kehadiran digital yang profesional dan responsif, memudahkan pelanggan menemukan produk serta lokasi toko.",
-          stack: ["HTML5", "CSS3", "JavaScript", "Figma (UI/UX Prototyping)"],
+            "Retensi mencapai puncak sekitar 20–38% pada Month 1 sebelum turun tajam. Cohort Desember 2010 paling konsisten; analisis menyarankan uji kampanye re-engagement atau loyalitas pada Month 2–3.",
+          stack: ["Python", "Pandas", "NumPy", "Seaborn", "Google Colab"],
         },
       ],
     },
     certifications: {
       eyebrow: "Sertifikasi",
-      heading: "Sertifikasi & Pelatihan",
+      heading: "Sertifikasi Data & Profesional",
       items: [
-        { title: "Sertifikasi BNSP Analis Data", detail: "8 unit kompetensi" },
-        { title: "Sertifikat Pemagangan KEMNAKER RI", detail: "Predikat Sangat Baik" },
-        { title: "Frontend Developer Course", detail: "Progate" },
-        { title: "AI for Work & Career Readiness", detail: "Google / Hacktiv8" },
+        { title: "Sertifikat Kompetensi Data Analyst BNSP", detail: "8 unit kompetensi" },
         { title: "Data Analytics & Business Metrics Series", detail: "MySkill" },
-        { title: "Excel Advanced Series", detail: "MySkill" },
+        { title: "Advanced Excel Series", detail: "MySkill" },
+        {
+          title: "Sertifikat Pemagangan Lulusan Perguruan Tinggi KEMNAKER RI",
+          detail: "Predikat kinerja Excellent",
+        },
       ],
     },
     contact: {
